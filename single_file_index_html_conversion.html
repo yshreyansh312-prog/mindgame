@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MindGame Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-5px);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-blue-100 to-white text-gray-900">
+
+  <!-- Header -->
+  <header class="flex flex-col md:flex-row items-center justify-between px-8 py-5 shadow-md bg-white sticky top-0 z-50 gap-4">
+    <h1 class="text-2xl font-bold">www.mindgame.com</h1>
+
+    <nav class="flex flex-wrap justify-center gap-4 text-lg">
+      <a href="#home" class="hover:text-blue-600">Home</a>
+      <a href="#news" class="hover:text-blue-600">News</a>
+      <a href="#games" class="hover:text-blue-600">Games</a>
+      <a href="#music" class="hover:text-blue-600">Music</a>
+      <a href="#todo" class="hover:text-blue-600">To-Do</a>
+      <a href="#social" class="hover:text-blue-600">Social</a>
+      <a href="#shopping" class="hover:text-blue-600">Shopping</a>
+      <a href="#contact" class="hover:text-blue-600">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="flex flex-col items-center justify-center text-center px-6 py-24">
+    <h2 class="text-5xl font-extrabold mb-6">
+      Build Your Dream Online Presence
+    </h2>
+
+    <p class="text-xl max-w-2xl text-gray-700 mb-8">
+      A clean, modern, and fully responsive website template you can use for school projects,
+      businesses, portfolios, or personal branding.
+    </p>
+
+    <button class="bg-blue-600 text-white px-8 py-3 rounded-2xl text-lg shadow-lg hover:bg-blue-700 transition">
+      Get Started
+    </button>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="px-8 py-20 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="text-4xl font-bold mb-8 text-center">Latest India News</h3>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-blue-50 rounded-3xl p-6 shadow-md transition duration-300 card-hover">
+          <h4 class="text-2xl font-semibold mb-3">Breaking News</h4>
+          <p class="text-gray-700">Live national headlines and important current affairs updates.</p>
+        </div>
+
+        <div class="bg-blue-50 rounded-3xl p-6 shadow-md transition duration-300 card-hover">
+          <h4 class="text-2xl font-semibold mb-3">Technology</h4>
+          <p class="text-gray-700">Latest updates from India's tech world and innovations.</p>
+        </div>
+
+        <div class="bg-blue-50 rounded-3xl p-6 shadow-md transition duration-300 card-hover">
+          <h4 class="text-2xl font-semibold mb-3">Sports</h4>
+          <p class="text-gray-700">Cricket, football, esports, and trending sports stories.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Games -->
+  <section id="games" class="px-8 py-20 bg-gray-100">
+    <div class="max-w-7xl mx-auto">
+      <h3 class="text-4xl font-bold text-center mb-6">Games</h3>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        <div class="bg-white rounded-3xl p-8 shadow-lg transition duration-300 card-hover">
+          <h4 class="text-2xl font-semibold mb-3">Browser Games</h4>
+          <p class="text-gray-700">Play instant online games directly in your browser.</p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 shadow-lg transition duration-300 card-hover">
+          <h4 class="text-2xl font-semibold mb-3">Mobile Games</h4>
+          <p class="text-gray-700">Discover trending Android and iOS games.</p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 shadow-lg transition duration-300 card-hover">
+          <h4 class="text-2xl font-semibold mb-3">Retro Classics</h4>
+          <p class="text-gray-700">Enjoy iconic classic and vintage games.</p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 shadow-lg transition duration-300 card-hover">
+          <h4 class="text-2xl font-semibold mb-3">Multiplayer</h4>
+          <p class="text-gray-700">Play competitive and cooperative online games.</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-2xl p-10 text-center border">
+        <h4 class="text-5xl font-extrabold text-blue-600 mb-4">9999999+ Games</h4>
+        <p class="text-xl text-gray-700">
+          Explore endless categories, mini-games, puzzles, multiplayer experiences, and trending titles.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Music -->
+  <section id="music" class="px-8 py-20 bg-white">
+    <div class="max-w-7xl mx-auto">
+      <h3 class="text-4xl font-bold mb-6 text-center">Music</h3>
+
+      <div class="grid md:grid-cols-4 gap-6 mb-12">
+        <div class="bg-blue-50 rounded-3xl p-6 shadow-lg">
+          <h4 class="text-2xl font-semibold mb-3">1800s Classics</h4>
+          <p class="text-gray-700">Historic classical and orchestral music collections.</p>
+        </div>
+
+        <div class="bg-blue-50 rounded-3xl p-6 shadow-lg">
+          <h4 class="text-2xl font-semibold mb-3">Retro Hits</h4>
+          <p class="text-gray-700">80s, 90s, and iconic vintage music playlists.</p>
+        </div>
+
+        <div class="bg-blue-50 rounded-3xl p-6 shadow-lg">
+          <h4 class="text-2xl font-semibold mb-3">Trending Now</h4>
+          <p class="text-gray-700">Latest popular songs and viral music tracks.</p>
+        </div>
+
+        <div class="bg-blue-50 rounded-3xl p-6 shadow-lg">
+          <h4 class="text-2xl font-semibold mb-3">New Releases</h4>
+          <p class="text-gray-700">Fresh officially released songs and albums.</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg p-8 border text-center">
+        <h4 class="text-2xl font-semibold mb-4">Now Playing</h4>
+
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+          <div>
+            <p class="text-xl font-bold">MindGame Music Player</p>
+            <p class="text-gray-600">High-quality streaming experience</p>
+          </div>
+
+          <div class="flex gap-4">
+            <button class="bg-blue-600 text-white px-6 py-3 rounded-2xl hover:bg-blue-700 transition">Play</button>
+            <button class="bg-gray-200 px-6 py-3 rounded-2xl hover:bg-gray-300 transition">Pause</button>
+            <button class="bg-gray-200 px-6 py-3 rounded-2xl hover:bg-gray-300 transition">Next</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Todo -->
+  <section id="todo" class="px-8 py-20 bg-gray-100">
+    <div class="max-w-5xl mx-auto">
+      <h3 class="text-4xl font-bold mb-6 text-center">To-Do List App</h3>
+
+      <div class="bg-white rounded-3xl shadow-2xl p-8">
+        <div class="flex flex-col md:flex-row gap-4 mb-8">
+          <input id="taskInput" type="text" placeholder="Add a new task..."
+            class="flex-1 p-4 rounded-2xl border text-lg" />
+
+          <button onclick="addTask()"
+            class="bg-blue-600 text-white px-8 py-4 rounded-2xl text-lg hover:bg-blue-700 transition">
+            Add Task
+          </button>
+        </div>
+
+        <div id="taskList" class="space-y-4">
+          <div class="flex items-center justify-between bg-gray-50 p-5 rounded-2xl shadow-sm">
+            <div class="flex items-center gap-4">
+              <input type="checkbox" class="w-5 h-5" />
+              <span class="text-lg font-semibold">Complete Daily Challenges</span>
+            </div>
+
+            <button onclick="removeTask(this)" class="text-red-500 hover:text-red-700">Delete</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social -->
+  <section id="social" class="px-8 py-20 bg-white text-center">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="text-4xl font-bold mb-6">Social Links</h3>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <a href="https://instagram.com" target="_blank"
+          class="bg-pink-50 rounded-3xl p-8 shadow-lg transition duration-300 text-left card-hover">
+          <h4 class="text-2xl font-semibold mb-2">Instagram</h4>
+          <p class="text-gray-700">Share photos, reels, and stories.</p>
+        </a>
+
+        <a href="https://youtube.com" target="_blank"
+          class="bg-red-50 rounded-3xl p-8 shadow-lg transition duration-300 text-left card-hover">
+          <h4 class="text-2xl font-semibold mb-2">YouTube</h4>
+          <p class="text-gray-700">Watch videos, music, and live streams.</p>
+        </a>
+
+        <a href="https://discord.com" target="_blank"
+          class="bg-indigo-50 rounded-3xl p-8 shadow-lg transition duration-300 text-left card-hover">
+          <h4 class="text-2xl font-semibold mb-2">Discord</h4>
+          <p class="text-gray-700">Join communities and chat with friends.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shopping -->
+  <section id="shopping" class="px-8 py-20 bg-gray-100">
+    <div class="max-w-6xl mx-auto text-center">
+      <h3 class="text-4xl font-bold mb-6">Shopping</h3>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <a href="https://amazon.in" target="_blank"
+          class="bg-white rounded-3xl p-8 shadow-lg transition duration-300 text-left card-hover">
+          <h4 class="text-2xl font-semibold mb-2">Amazon</h4>
+          <p class="text-gray-700">Shop electronics, fashion, books, and more.</p>
+        </a>
+
+        <a href="https://flipkart.com" target="_blank"
+          class="bg-white rounded-3xl p-8 shadow-lg transition duration-300 text-left card-hover">
+          <h4 class="text-2xl font-semibold mb-2">Flipkart</h4>
+          <p class="text-gray-700">Discover deals on gadgets and clothing.</p>
+        </a>
+
+        <a href="https://myntra.com" target="_blank"
+          class="bg-white rounded-3xl p-8 shadow-lg transition duration-300 text-left card-hover">
+          <h4 class="text-2xl font-semibold mb-2">Myntra</h4>
+          <p class="text-gray-700">Explore fashion and lifestyle collections.</p>
+        </a>
+
+        <a href="https://meesho.com" target="_blank"
+          class="bg-white rounded-3xl p-8 shadow-lg transition duration-300 text-left card-hover">
+          <h4 class="text-2xl font-semibold mb-2">Meesho</h4>
+          <p class="text-gray-700">Affordable shopping for daily essentials.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="px-8 py-20 bg-white text-center">
+    <h3 class="text-4xl font-bold mb-6">Contact</h3>
+
+    <p class="text-lg text-gray-700 mb-8">
+      Email: yourname@example.com
+    </p>
+
+    <form class="max-w-xl mx-auto grid gap-4">
+      <input type="text" placeholder="Your Name" class="p-4 rounded-2xl border" />
+
+      <input type="email" placeholder="Your Email" class="p-4 rounded-2xl border" />
+
+      <textarea placeholder="Your Message" rows="5" class="p-4 rounded-2xl border"></textarea>
+
+      <button class="bg-blue-600 text-white py-3 rounded-2xl text-lg hover:bg-blue-700 transition">
+        Send Message
+      </button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-6">
+    <p>© 2026 MindGame Website. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function addTask() {
+      const input = document.getElementById('taskInput');
+      const taskText = input.value.trim();
+
+      if (taskText === '') return;
+
+      const taskList = document.getElementById('taskList');
+
+      const task = document.createElement('div');
+      task.className = 'flex items-center justify-between bg-gray-50 p-5 rounded-2xl shadow-sm';
+
+      task.innerHTML = `
+        <div class="flex items-center gap-4">
+          <input type="checkbox" class="w-5 h-5" />
+          <span class="text-lg font-semibold">${taskText}</span>
+        </div>
+        <button onclick="removeTask(this)" class="text-red-500 hover:text-red-700">Delete</button>
+      `;
+
+      taskList.appendChild(task);
+      input.value = '';
+    }
+
+    function removeTask(button) {
+      button.parentElement.remove();
+    }
+  </script>
+
+</body>
+</html>
